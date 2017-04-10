@@ -1,3 +1,3 @@
 Welcome to the **SUBSPACE** wiki!
 
-![Subspace Logo](https://github.com/subspace-engine/subspace/resources/subspace-circle.png "Subspace Logo")
+![Subspace Logo](https://raw.githubusercontent.com/subspace-engine/subspace/master/resources/subspace-circle.png "Subspace Logo")
