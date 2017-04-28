@@ -13,9 +13,7 @@ In a mixture of gases, each gas has a partial pressure which is the hypothetical
 
 ### [Oxygen Toxicity](https://en.wikipedia.org/wiki/Oxygen_toxicity)
 
-Oxygen toxicity is a condition resulting from the harmful effects of breathing molecular oxygen (O<sub>2</sub>) at increased partial pressures. 
-
-Central nervous system oxygen toxicity manifests as symptoms such as visual changes (especially tunnel vision), ringing in the ears (tinnitus), nausea, twitching (especially of the face), behavioural changes (irritability, anxiety, confusion), and dizziness. This may be followed by a tonic–clonic seizure consisting of two phases: intense muscle contraction occurs for several seconds (tonic phase); followed by rapid spasms of alternate muscle relaxation and contraction producing convulsive jerking (clonic phase). The seizure ends with a period of unconsciousness
+Oxygen toxicity is a condition resulting from the harmful effects of breathing molecular oxygen (O<sub>2</sub>) at increased partial pressures.
 
 The astronauts in the Gemini and Apollo programs breathed 100% oxygen at reduced pressure for up to two weeks with no problems.
 
