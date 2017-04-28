@@ -19,6 +19,29 @@ The astronauts in the Gemini and Apollo programs breathed 100 percent oxygen at 
 ### Carbon Dioxide Poisoning (Hypercapnia)
 Symptoms: Nausea, vomiting, dizziness, headache, rapid breathing and heart rate, and flushing can occur with carbon dioxide poisoning. Severe cases of carbon dioxide toxicity progress to confusion, convulsions, and loss of consciousness.
 
-# Sourcea of Oxygen
+# Sources of Oxygen
 
 ## Electrolysis
+Electrolysis of water is the decomposition of water (H2O) into oxygen (O2) and hydrogen gas (H2) due to an electric current being passed through the water. The reaction has a standard potential of −1.23 V, meaning it ideally requires a potential difference of 1.23 volts to split water.
+
+This technique can be used to make hydrogen fuel (hydrogen gas) and breathable oxygen; though currently most industrial methods make hydrogen fuel from natural gas instead.
+
+A DC electrical power source is connected to two electrodes, or two plates (typically made from some inert metal such as platinum, stainless steel or iridium) which are placed in the water. Hydrogen will appear at the cathode (where electrons enter the water), and oxygen will appear at the anode.[3] Assuming ideal faradaic efficiency, the amount of hydrogen generated is twice the amount of oxygen, and both are proportional to the total electrical charge conducted by the solution.[4] However, in many cells competing side reactions occur, resulting in different products and less than ideal faradaic efficiency.
+
+The following cations have lower electrode potential than H+ and are therefore suitable for use as electrolyte cations: Li+, Rb+, K+, Cs+, Ba2+, Sr2+, Ca2+, Na+, and Mg2+. Sodium and lithium are frequently used, as they form inexpensive, soluble salts.
+
+If an acid is used as the electrolyte, the cation is H+, and there is no competitor for the H+ created by disassociating water. The most commonly used anion is sulfate (SO2−
+4), as it is very difficult to oxidize, with the standard potential for oxidation of this ion to the peroxydisulfate ion being −2.05 volts.
+
+Strong acids such as sulfuric acid (H2SO4), and strong bases such as potassium hydroxide (KOH), and sodium hydroxide (NaOH) are frequently used as electrolytes due to their strong conducting abilities.
+
+A solid polymer electrolyte can also be used such as Nafion and when applied with a special catalyst on each side of the membrane can efficiently split the water molecule with as little as 1.5 Volts. 
+
+High pressure
+High pressure electrolysis is the electrolysis of water with a compressed hydrogen output around 120–200 Bar (1740–2900 psi). By pressurising the hydrogen in the electrolyser, the need for an external hydrogen compressor is eliminated; the average energy consumption for internal compression is around 3%.[
+
+High-temperature
+High-temperature electrolysis (also HTE or steam electrolysis) is a method currently being investigated for water electrolysis with a heat engine. High temperature electrolysis may be preferable to traditional room-temperature electrolysis because some of the energy is supplied as heat, which is cheaper than electricity, and because the electrolysis reaction is more efficient at higher temperatures.
+
+Nickel/iron
+In 2014, researchers announced an electrolysis system made of inexpensive, abundant nickel and iron rather than precious metal catalysts, such as platinum or iridium. The nickel-metal/nickel-oxide structure is more active than pure nickel metal or pure nickel oxide alone. The catalyst significantly lowers the required voltage.Also nickel–iron batteries are being investigated for use as combined batteries and electrolysis for hydrogen production. Those "battolysers" could be charged and discharged like conventional batteries, and would produce hydrogen when fully charged.
