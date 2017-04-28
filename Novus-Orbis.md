@@ -5,11 +5,11 @@ Novus Orbis is a text-based strategy-survival game set on an alien planet. You p
 
 # Resources
 
-## Oxygen
-The most important substance for keeping yourself alive. The planet is poor in atmospheric oxygen. You have a stored supply in your ship, but it will soon run out. Furthermore, its scarcity makes burning anything very difficult.
+## [Oxygen](https://github.com/subspace-engine/subspace/wiki/Oxygen)
+The most important substance for keeping yourself alive. The planet is poor in atmospheric oxygen. You have a stored supply in your ship, but it will soon run out. Furthermore, its scarcity on the planet makes burning anything a very expensive process.
 
 ### Sources
-* Electolysia: Water can be split into oxygen and hydrogen in an electrolyser. This uses quite a bit of power, though.
+* [Electolysis](https://github.com/subspace-engine/subspace/wiki/Electrolysis): Water can be split into oxygen and hydrogen in an electrolyser.
 * Extracted from the atmosphere: There may be trace amounts of oxygen in the atmosphere that can be filtered out.
 * Mined: There may be naturally occuring sources of underground oxygen.
 * Carbon Scrubbing: Whilst this doesn't produce more oxygen, as such, it does remove toxic carbon dioxode from the air.
