@@ -45,3 +45,10 @@ High-temperature electrolysis (also HTE or steam electrolysis) is a method curre
 
 Nickel/iron
 In 2014, researchers announced an electrolysis system made of inexpensive, abundant nickel and iron rather than precious metal catalysts, such as platinum or iridium. The nickel-metal/nickel-oxide structure is more active than pure nickel metal or pure nickel oxide alone. The catalyst significantly lowers the required voltage.Also nickel–iron batteries are being investigated for use as combined batteries and electrolysis for hydrogen production. Those "battolysers" could be charged and discharged like conventional batteries, and would produce hydrogen when fully charged.
+
+There are two main technologies available on the market, alkaline and proton exchange membrane (PEM) electrolysers. Alkaline electrolysers are cheaper in terms of investment (they generally use nickel catalysts), but less efficient; PEM electrolysers, conversely, are more expensive (they generally use expensive platinum-group metal catalysts) but are more efficient and can operate at higher current densities, and can therefore be possibly cheaper if the hydrogen production is large enough.
+
+A 100%-efficient electrolyser would consume 39.4 kilowatt-hours per kilogram (142 MJ/kg) of hydrogen,[20] 12,749 joules per litre (12.75 MJ/m3). Practical electrolysis (using a rotating electrolyser at 15 bar pressure) may consume 50 kilowatt-hours per kilogram (180 MJ/kg), and a further 15 kilowatt-hours (54 MJ) if the hydrogen is compressed.
+
+
+Reported working efficiencies were for alkaline in 1996 lying in the 50–60% range for the smaller electrolysers and around 65–70% for the larger plants. Theoretical efficiency for PEM electrolysers are predicted up to 94% Ranges in 2014 were 43–67% for the alkaline and 40–67% for the PEM, they should progress in 2030 to 53–70% for the alkaline and 62–74% for the PEM.
